@@ -1,0 +1,443 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Updated color system for premium co-working space design */
+  --background: #f7f9fc; /* Light Grey */
+  --foreground: #0a2342; /* Navy Blue */
+  --card: #ffffff; /* White */
+  --card-foreground: #0a2342; /* Navy Blue */
+  --popover: #ffffff; /* White */
+  --popover-foreground: #0a2342; /* Navy Blue */
+  --primary: #0a2342; /* Navy Blue */
+  --primary-foreground: #ffffff; /* White */
+  --secondary: #ffd700; /* Yellow */
+  --secondary-foreground: #0a2342; /* Navy Blue */
+  --muted: #f7f9fc; /* Light Grey */
+  --muted-foreground: #374151; /* Dark Grey */
+  --accent: #ffd700; /* Yellow */
+  --accent-foreground: #0a2342; /* Navy Blue */
+  --destructive: #dc2626; /* Red for alerts */
+  --destructive-foreground: #ffffff; /* White */
+  --border: #e0e0e0; /* Light Border Color */
+  --input: #ffffff; /* White Input Background */
+  --ring: rgba(255, 215, 0, 0.5); /* Yellow Ring Effect */
+  --chart-1: #ffd700; /* Yellow */
+  --chart-2: #0a2342; /* Navy Blue */
+  --chart-3: #f7f9fc; /* Light Grey */
+  --chart-4: #0a2342; /* Navy Blue */
+  --chart-5: #ffd700; /* Yellow */
+  --radius: 0.5rem; /* Rounded Corners */
+  --sidebar: #f7f9fc; /* Light Grey Sidebar */
+  --sidebar-foreground: #0a2342; /* Navy Blue Text */
+  --sidebar-primary: #0a2342; /* Navy Blue */
+  --sidebar-primary-foreground: #ffffff; /* White */
+  --sidebar-accent: #ffd700; /* Yellow */
+  --sidebar-accent-foreground: #0a2342; /* Navy Blue */
+  --sidebar-border: #e0e0e0; /* Light Border Color */
+  --sidebar-ring: rgba(255, 215, 0, 0.5); /* Yellow Ring Effect */
+}
+
+.dark {
+  --background: #0a2342;
+  --foreground: #ffffff;
+  --card: #1a3a5c;
+  --card-foreground: #ffffff;
+  --popover: #1a3a5c;
+  --popover-foreground: #ffffff;
+  --primary: #ffd700;
+  --primary-foreground: #0a2342;
+  --secondary: #374151;
+  --secondary-foreground: #ffffff;
+  --muted: #374151;
+  --muted-foreground: #9ca3af;
+  --accent: #ffd700;
+  --accent-foreground: #0a2342;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #374151;
+  --input: #1a3a5c;
+  --ring: rgba(255, 215, 0, 0.3);
+  --chart-1: #ffd700;
+  --chart-2: #ffffff;
+  --chart-3: #374151;
+  --chart-4: #9ca3af;
+  --chart-5: #1a3a5c;
+  --sidebar: #0a2342;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffd700;
+  --sidebar-primary-foreground: #0a2342;
+  --sidebar-accent: #374151;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #374151;
+  --sidebar-ring: rgba(255, 215, 0, 0.3);
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Simplified animations - removed aggressive scroll animations and opacity changes */
+/* Subtle keyframe animations */
+@keyframes gentle-float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes subtle-fade-in {
+  from {
+    opacity: 0.8;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes soft-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes blink {
+  0%,
+  50% {
+    border-color: transparent;
+  }
+  51%,
+  100% {
+    border-color: var(--secondary);
+  }
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Adding infinite scroll animation for seamless partner logo carousel */
+@keyframes infinite-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-33.333%);
+  }
+}
+
+/* Minimal animation classes - removed complex scroll-triggered animations */
+.animate-gentle-float {
+  animation: gentle-float 4s ease-in-out infinite;
+}
+
+.animate-subtle-fade-in {
+  animation: subtle-fade-in 0.5s ease-out;
+}
+
+.animate-soft-pulse {
+  animation: soft-pulse 3s ease-in-out infinite;
+}
+
+.animate-scroll-left {
+  animation: scroll-left 30s linear infinite;
+}
+
+/* Adding infinite scroll animation class for partner carousel */
+.animate-infinite-scroll {
+  animation: infinite-scroll 25s linear infinite;
+}
+
+/* Simplified hover effects - reduced intensity */
+.hover-lift {
+  transition: transform 0.2s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+}
+
+.hover-scale {
+  transition: transform 0.2s ease;
+}
+
+.hover-scale:hover {
+  transform: scale(1.02);
+}
+
+.hover-glow {
+  transition: box-shadow 0.2s ease;
+}
+
+.hover-glow:hover {
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.2);
+}
+
+/* Custom button class to ensure proper contrast */
+.btn-book-space {
+  background-color: #ffd700 !important;
+  color: #0a2342 !important;
+  border: none !important;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-book-space:hover {
+  background-color: #ffed4e !important;
+  color: #0a2342 !important;
+  transform: scale(1.05);
+}
+
+.btn-book-space:focus {
+  background-color: #ffd700 !important;
+  color: #0a2342 !important;
+}
+
+.btn-book-space:active {
+  background-color: #e6c200 !important;
+  color: #0a2342 !important;
+}
+
+/* Button Effects - simplified */
+.btn-premium {
+  transition: all 0.2s ease;
+}
+
+.btn-primary-contrast {
+  background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+  color: #0a2342;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-primary-contrast:hover {
+  background: linear-gradient(135deg, #ffed4e 0%, #ffd700 100%);
+  color: #0a2342;
+}
+
+.btn-outline-contrast {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  backdrop-filter: blur(8px);
+}
+
+.btn-outline-contrast:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.4);
+  color: white;
+}
+
+/* Removed all scroll-triggered fade animations that were causing elements to vanish */
+/* Text Effects */
+.text-gradient {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Card Effects - minimal */
+.card-hover-effect {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover-effect:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(10, 35, 66, 0.1);
+}
+
+/* Responsive and Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .hover-lift:hover {
+    transform: translateY(-1px);
+  }
+
+  .card-hover-effect:hover {
+    transform: translateY(-1px);
+  }
+}
+
+/* Dark Mode Adjustments */
+.dark .glass-effect {
+  background: rgba(10, 35, 66, 0.1);
+  border: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.dark .hover-lift:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.dark .card-hover-effect:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Continuous Infinite Loop — Row 1 (scroll left) */
+@keyframes infinite-scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-200%);
+  }
+}
+
+/* Continuous Infinite Loop — Row 2 (scroll right) */
+@keyframes infinite-scroll-right {
+  0% {
+    transform: translateX(-200%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* Apply to container tracks */
+.scroll-track-left {
+  display: flex;
+  animation: infinite-scroll-left 30s linear infinite;
+  will-change: transform;
+}
+
+.scroll-track-right {
+  display: flex;
+  animation: infinite-scroll-right 30s linear infinite;
+  will-change: transform;
+}
+
+@keyframes fade1 {
+  0%, 33% { opacity: 1; }
+  34%, 100% { opacity: 0; }
+}
+
+@keyframes fade2 {
+  0%, 33% { opacity: 0; }
+  34%, 66% { opacity: 1; }
+  67%, 100% { opacity: 0; }
+}
+
+@keyframes fade3 {
+  0%, 66% { opacity: 0; }
+  67%, 100% { opacity: 1; }
+}
+
+.animate-fade-img-1 {
+  animation: fade1 9s infinite;
+}
+
+.animate-fade-img-2 {
+  animation: fade2 9s infinite;
+}
+
+.animate-fade-img-3 {
+  animation: fade3 9s infinite;
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-scale-in {
+  animation: scale-in 0.3s ease-out forwards;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out forwards;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

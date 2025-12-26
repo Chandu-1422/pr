@@ -1,0 +1,45 @@
+"use client";
+
+import { X } from "lucide-react";
+import ContactForm from "./ContactForm";
+import { useModal } from "./ModalProvider";
+import { useEffect } from "react";
+
+export default function PopupModal() {
+  const { closeModal } = useModal();
+
+  useEffect(() => {
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = "auto";
+    };
+  }, []);
+
+  return (
+    <div
+      className="fixed inset-0 z-[999] flex items-center justify-center 
+      bg-black/60 backdrop-blur-md transition-opacity animate-fade-in"
+      onClick={closeModal}
+    >
+      <div
+        onClick={(e) => e.stopPropagation()}
+        className="relative w-full max-w-xl mx-4 
+        rounded-3xl bg-white/90 backdrop-blur-xl 
+        shadow-2xl border border-white/30
+        animate-scale-in"
+      >
+        <button
+          onClick={closeModal}
+          className="absolute top-4 right-4 rounded-full p-2 
+          hover:bg-black/10 transition"
+        >
+          <X className="w-5 h-5" />
+        </button>
+
+        <div className="p-8">
+          <ContactForm />
+        </div>
+      </div>
+    </div>
+  );
+}
