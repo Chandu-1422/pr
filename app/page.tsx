@@ -109,7 +109,7 @@ export default function HomePage() {
     { name: "regus", logo: "regus.png" },
     { name: "91S", logo: "/91S.jpg" },
     { name: "innov8", logo: "/innov8.png" },
-    { name: "isprout", logo: "/isprout.jpg" },
+    { name: "isprout", logo: "/ispro.jpg" },
     { name: "Elite", logo: "/elite.jpg" },
     { name: "alt", logo: "/alt.png" },
     { name: "efc", logo: "/efc.png" },
