@@ -20,7 +20,7 @@ export default function PuneSpacesPage() {
   { name: "DevX", location: "Shivaji Nagar", no_of_branches: "10", image: "/pune/devx.png" },
   { name: "Cowerkz Coworking Space", location: "Aundh", no_of_branches: "5–10", image: "/pune/cowerkz.png" },
   { name: "315 Work Avenue", location: "Kalyani Nagar", no_of_branches: "5–10", image: "/pune/315work.png" },
-  { name: "Red Bricks", location: "Pune (Multiple)", no_of_branches: "5–10", image: "/pune/redbricks.png" },
+  { name: "Red Bricks", location: "Pune (Multiple)", no_of_branches: "5–10", image: "/pune/red.png" },
   { name: "iSprout", location: "Balewadi", no_of_branches: "2", image: "/pune/isprout.png" },
   { name: "Starthub Cowork", location: "Baner", no_of_branches: "3", image: "/pune/start.png" },
   { name: "Bootstart", location: "Aundh", no_of_branches: "5–10", image: "/pune/bootstart.png" },
