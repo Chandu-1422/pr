@@ -69,7 +69,7 @@ export default function ServicesPage() {
       icon: Lightbulb,
       title: "Event Spaces",
       desc: "Purpose-built spaces for workshops & launches.",
-      image: "/event.jpeg",
+      image: "/eventspace.jpg",
     },
     {
       icon: Globe,
