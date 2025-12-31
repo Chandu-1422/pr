@@ -343,7 +343,7 @@ export default function AboutPage() {
         {
           name: "Pratap B",
           title: "Business Head",
-          bio: "Prathap heads Business and Growth, driving the company’s expansion, enterprise relationships, and strategic partnerships. With a Master’s in MCA and over a decade of experience across IT, textile, and real estate, he brings a strong cross-industry perspective to building scalable businesses. Coming from an entrepreneurial textile background, he combines market intelligence with execution excellence and a client-first mindset. Deeply involved in shaping expansion strategy and partnerships across developers, operators, and enterprises, Prathap believes that sustainable success is built on trust, strong fundamentals, and creating value for all stakeholders.",
+          bio: "Prathap heads Business and Growth, driving expansion, enterprise relationships, and strategic partnerships. With a Master’s in MCA and over a decade of experience across IT, textile, and real estate, he brings a strong cross-industry lens to building scalable businesses. From an entrepreneurial textile background, he blends market intelligence with execution excellence and a client-first mindset, believing sustainable success is built on trust, strong fundamentals, and shared value creation",
           image: "/pratap.png",
           social: [
             { icon: <Linkedin className="w-4 h-4" />, url: "https://www.linkedin.com/in/prathap-b-b2350151?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" },
