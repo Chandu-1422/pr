@@ -343,7 +343,7 @@ export default function AboutPage() {
         {
           name: "Pratap B",
           title: "Business Head",
-          bio: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
+          bio: "Prathap heads Business and Growth, driving the company’s expansion, enterprise relationships, and strategic partnerships. With a Master’s in MCA and over a decade of experience across IT, textile, and real estate, he brings a strong cross-industry perspective to building scalable businesses. Coming from an entrepreneurial textile background, he combines market intelligence with execution excellence and a client-first mindset. Deeply involved in shaping expansion strategy and partnerships across developers, operators, and enterprises, Prathap believes that sustainable success is built on trust, strong fundamentals, and creating value for all stakeholders.",
           image: "/pratap.png",
           social: [
             { icon: <Linkedin className="w-4 h-4" />, url: "#" },
