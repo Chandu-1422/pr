@@ -167,10 +167,10 @@ export function Footer() {
 
     <div className="flex space-x-4">
       {[
-        { icon: Facebook, href: "#", label: "Facebook" },
-        { icon: Youtube, href: "#", label: "Youtube" },
+        { icon: Facebook, href: "https://www.facebook.com/allyspaces/", label: "Facebook" },
+        { icon: Youtube, href: "https://www.youtube.com/channel/UCFNZFb56RIHPdonlGTjec4w", label: "Youtube" },
         { icon: Instagram, href: "https://www.instagram.com/allyspaces.in/?igsh=bzV3c2djYnZlc2lq#", label: "Instagram" },
-        { icon: Linkedin, href: "#", label: "LinkedIn" },
+        { icon: Linkedin, href: "https://in.linkedin.com/company/allycoworkingapp", label: "LinkedIn" },
       ].map(({ icon: Icon, href, label }) => (
         <a
           key={label}
@@ -257,7 +257,7 @@ export function Footer() {
     <div className="pt-4">
       <h4 className="font-semibold text-white mb-3">Prime Locations</h4>
       <div className="space-y-2">
-        {["Hyderabad", "Bangalore", "Chennai", "Vizag", "Pune"].map(
+        {["Hyderabad", "Bangalore", "Chennai", "NCR Delhi", "Pune"].map(
           (benefit) => (
             <div key={benefit} className="flex items-center space-x-2">
               <div className="w-1.5 h-1.5 bg-secondary rounded-full"></div>

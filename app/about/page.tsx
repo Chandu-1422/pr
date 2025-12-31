@@ -5,7 +5,7 @@ import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import { Card, CardContent } from "@/components/ui/card"
 import { Users, Target, Award, Globe } from "lucide-react"
-import { Linkedin, Twitter, Github } from "lucide-react"
+import { Linkedin, Instagram, Github } from "lucide-react"
 
 export default function AboutPage() {
   useEffect(() => {
@@ -326,8 +326,8 @@ export default function AboutPage() {
           bio: "Lakshmisravanthi, a Management post-graduate from Symbiosis and a Harvard alumna, hails from the renowned Pavani Group in construction. With extensive experience in Real Estate, Marketing, Sales, and HR, she brings a global perspective and sharp business insight. Driven by passion and determination, she left a successful corporate career to pioneer a venture in rental office spaces—turning vision into a bold movement for the new economy.",
           image: "/Sravanthi Mam.jpg",
           social: [
-            { icon: <Linkedin className="w-4 h-4" />, url: "#" },
-            { icon: <Twitter className="w-4 h-4" />, url: "#" },
+            { icon: <Linkedin className="w-4 h-4" />, url: "https://www.linkedin.com/in/lakshmi-sravanthi-pakalapati-7a950136?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" },
+            { icon: <Instagram className="w-4 h-4" />, url: "#" },
           ],
         },
         {
@@ -337,7 +337,7 @@ export default function AboutPage() {
           image: "/Santham COO.png",
           social: [
             { icon: <Linkedin className="w-4 h-4" />, url: "#" },
-            { icon: <Twitter className="w-4 h-4" />, url: "#" },
+            { icon: <Instagram className="w-4 h-4" />, url: "#" },
           ],
         },
         {
@@ -346,8 +346,8 @@ export default function AboutPage() {
           bio: "Prathap heads Business and Growth, driving the company’s expansion, enterprise relationships, and strategic partnerships. With a Master’s in MCA and over a decade of experience across IT, textile, and real estate, he brings a strong cross-industry perspective to building scalable businesses. Coming from an entrepreneurial textile background, he combines market intelligence with execution excellence and a client-first mindset. Deeply involved in shaping expansion strategy and partnerships across developers, operators, and enterprises, Prathap believes that sustainable success is built on trust, strong fundamentals, and creating value for all stakeholders.",
           image: "/pratap.png",
           social: [
-            { icon: <Linkedin className="w-4 h-4" />, url: "#" },
-            { icon: <Twitter className="w-4 h-4" />, url: "#" },
+            { icon: <Linkedin className="w-4 h-4" />, url: "https://www.linkedin.com/in/prathap-b-b2350151?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" },
+            { icon: <Instagram className="w-4 h-4" />, url: "#" },
           ],
         },
       ].map((founder, index) => (
