@@ -156,7 +156,7 @@ export default function HomePage() {
               className="text-xl md:text-2xl leading-relaxed text-pretty max-w-2xl mx-auto text-white/95 fade-in-up"
               style={{ animationDelay: "2s" }}
             >
-              Experience the future of work in our premium co-working spaces designed
+              Experience the future of work in our premium coworking spaces designed
               for innovation, collaboration, and success.
             </p>
 

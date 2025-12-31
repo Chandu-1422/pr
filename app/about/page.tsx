@@ -336,7 +336,7 @@ export default function AboutPage() {
           bio: "Shantam leads the Business Strategy and Operations team with over 15 years of experience across IT, Manufacturing, Automotive, and eCommerce. An IIM Ahmedabad alumnus with a PhD in Business Policy and Strategy, he specializes in building sustainable business strategies. A passionate educator and researcher, he teaches strategy at IIM and publishes in leading journals. Outside work, he enjoys lawn tennis, music, and engaging conversations on almost any topic.",
           image: "/Santham COO.png",
           social: [
-            { icon: <Linkedin className="w-4 h-4" />, url: "#" },
+            { icon: <Linkedin className="w-4 h-4" />, url: "https://www.linkedin.com/in/shantamshukla?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" },
             { icon: <Instagram className="w-4 h-4" />, url: "#" },
           ],
         },

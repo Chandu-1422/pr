@@ -43,7 +43,7 @@ export function Footer() {
       name: "Ravi Kumar",
       role: "Freelance Designer",
       company: "Creative Studio",
-      content: "Best co-working space in the city. Amazing amenities and perfect atmosphere.",
+      content: "Best coworking space in the city. Amazing amenities and perfect atmosphere.",
       rating: 5,
     },
     {
@@ -146,7 +146,7 @@ export function Footer() {
     />
     </div>
     <p className="text-white/80 text-sm leading-relaxed">
-      Empowering professionals with premium co-working spaces designed for productivity, collaboration, and
+      Empowering professionals with premium coworking spaces designed for productivity, collaboration, and
       growth across 35+ locations.
     </p>
 
