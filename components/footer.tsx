@@ -169,7 +169,7 @@ export function Footer() {
       {[
         { icon: Facebook, href: "#", label: "Facebook" },
         { icon: Youtube, href: "#", label: "Youtube" },
-        { icon: Instagram, href: "#", label: "Instagram" },
+        { icon: Instagram, href: "https://www.instagram.com/allyspaces.in/?igsh=bzV3c2djYnZlc2lq#", label: "Instagram" },
         { icon: Linkedin, href: "#", label: "LinkedIn" },
       ].map(({ icon: Icon, href, label }) => (
         <a
