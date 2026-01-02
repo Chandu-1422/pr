@@ -8,6 +8,9 @@ import { ModalProvider } from "@/components/modal/ModalProvider";
 export const metadata: Metadata = {
   title: "Ally Spaces | Best Co-working Spaces",
   description: "Ally Spaces",
+  icons: {
+    icon: '/top bar.png', // 👈 your logo path here
+  },
 };
 
 export default function RootLayout({
