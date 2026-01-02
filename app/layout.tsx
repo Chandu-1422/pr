@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: "Ally Spaces | Best Co-working Spaces",
   description: "Ally Spaces",
   icons: {
-    icon: '/top bar.png', // 👈 your logo path here
+    icon: '/bar.png', // 👈 your logo path here
   },
 };
 
