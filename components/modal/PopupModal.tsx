@@ -21,19 +21,19 @@ export default function PopupModal() {
       className="
         fixed inset-0 z-[999]
         flex items-center justify-center
-        px-3
+        px-4 sm:px-6
         bg-black/60 backdrop-blur-md
-        animate-fade-in
+        transition-opacity animate-fade-in
       "
       onClick={closeModal}
     >
       <div
         onClick={(e) => e.stopPropagation()}
         className="
-          relative w-full
-          max-w-[360px] sm:max-w-[420px]
-          rounded-2xl
-          bg-white/95 backdrop-blur-xl
+          relative w-full max-w-xl
+          max-h-[90vh] overflow-y-auto
+          rounded-3xl
+          bg-white/90 backdrop-blur-xl
           shadow-2xl border border-white/30
           animate-scale-in
         "
@@ -42,17 +42,18 @@ export default function PopupModal() {
         <button
           onClick={closeModal}
           className="
-            absolute top-3 right-3
+            absolute top-4 right-4 z-10
             rounded-full p-2
-            hover:bg-black/10 transition
+            hover:bg-black/10
+            transition
           "
           aria-label="Close modal"
         >
-          <X className="w-4 h-4" />
+          <X className="w-5 h-5" />
         </button>
 
         {/* Form */}
-        <div className="p-4 sm:p-5">
+        <div className="p-6 sm:p-8">
           <ContactForm />
         </div>
       </div>
