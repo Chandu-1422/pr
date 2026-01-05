@@ -49,7 +49,6 @@ export default function ContactForm() {
     }
 
     closeModal();
-    alert("Form submitted successfully!");
 
   } catch (err: any) {
     console.error(err);

@@ -8,6 +8,7 @@ import { useEffect } from "react";
 export default function PopupModal() {
   const { closeModal } = useModal();
 
+  // 🔒 Lock background scroll
   useEffect(() => {
     document.body.style.overflow = "hidden";
     return () => {
@@ -28,6 +29,7 @@ export default function PopupModal() {
         shadow-2xl border border-white/30
         animate-scale-in"
       >
+        {/* Close Button */}
         <button
           onClick={closeModal}
           className="absolute top-4 right-4 rounded-full p-2 
@@ -36,6 +38,7 @@ export default function PopupModal() {
           <X className="w-5 h-5" />
         </button>
 
+        {/* Form */}
         <div className="p-8">
           <ContactForm />
         </div>
