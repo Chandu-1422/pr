@@ -208,18 +208,18 @@ export default function HomePage() {
               </p>
 
               <Button
-  size="lg"
-  className="mt-4"
-  onClick={() => {
-    const target = document.getElementById("workspaces-section")
-    target?.scrollIntoView({
-      behavior: "smooth",
-      block: "start",
-    })
-  }}
->
-  Explore Workspaces
-</Button>
+              size="lg"
+              className="mt-4"
+              onClick={() => {
+                const target = document.getElementById("workspaces-section")
+                target?.scrollIntoView({
+                  behavior: "smooth",
+                  block: "start",
+                })
+              }}
+            >
+              Explore Workspaces
+            </Button>
 
             </div>
 
