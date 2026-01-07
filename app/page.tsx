@@ -207,9 +207,20 @@ export default function HomePage() {
                 amenities, and inspiring environments—only at Ally Spaces.
               </p>
 
-              <Button size="lg" className="mt-4">
-                Explore Workspaces
-              </Button>
+              <Button
+  size="lg"
+  className="mt-4"
+  onClick={() => {
+    const target = document.getElementById("workspaces-section")
+    target?.scrollIntoView({
+      behavior: "smooth",
+      block: "start",
+    })
+  }}
+>
+  Explore Workspaces
+</Button>
+
             </div>
 
             {/* RIGHT — IMAGE SLIDER */}
@@ -241,7 +252,7 @@ export default function HomePage() {
 
 
       {/* Enhanced City Carousel with landmarks */}
-      <section className="py-20 bg-background">
+      <section id="workspaces-section" className="py-20 bg-background">
   <div className="container mx-auto px-4 sm:px-6 lg:px-8">
 
     {/* Heading */}
