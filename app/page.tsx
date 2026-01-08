@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react"
 import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
+import { useRouter } from "next/navigation"
 import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card"
 import { ArrowDown, Users, Wifi, Coffee, Shield, Clock, MapPin, ChevronLeft, ChevronRight } from "lucide-react"
@@ -251,82 +252,87 @@ export default function HomePage() {
       </section>
 
 
-      {/* Enhanced City Carousel with landmarks */}
+      {/* Minimal Explore Workspaces & Clean City Carousel */}
       <section id="workspaces-section" className="py-20 bg-background">
-  <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
 
-    {/* Heading */}
-    <div className="text-center mb-14 fade-in-up">
-      <h2 className="text-4xl md:text-5xl font-semibold text-foreground mb-4">
-        Explore <span className="text-primary">Workspaces</span>
-      </h2>
-      <p className="text-lg text-muted-foreground max-w-xl mx-auto">
-        Discover beautiful workspaces in the finest locations.
-      </p>
-    </div>
+          {/* Heading */}
+          <div className="text-center mb-14 fade-in-up">
+            <h2 className="text-4xl md:text-5xl font-semibold text-foreground mb-4">
+              Explore <span className="text-primary">Workspaces</span>
+            </h2>
+            <p className="text-lg text-muted-foreground max-w-xl mx-auto">
+              Discover beautiful workspaces in the finest locations.
+            </p>
+          </div>
 
-    {/* Minimal Carousel */}
-    <div className="relative max-w-5xl mx-auto">
+          {/* Carousel */}
+          <div className="relative max-w-6xl mx-auto">
 
-      <div className="flex items-center justify-center space-x-6 overflow-hidden py-4">
-        {cities.map((location, index) => {
-          const isActive = index === currentCityIndex
-          const isNearby =
-            index === (currentCityIndex - 1 + cities.length) % cities.length ||
-            index === (currentCityIndex + 1) % cities.length
+            {/* Cards */}
+            <div className="flex items-center justify-center gap-6">
+              {cities.map((location, index) => {
+                const isActive = index === currentCityIndex
 
-          return (
-            <div
-              key={index}
-              className={`transition-all duration-500 cursor-pointer rounded-2xl overflow-hidden shadow-sm border border-border/40 bg-card
-                ${
-                  isActive
-                    ? "scale-100 opacity-100"
-                    : isNearby
-                    ? "scale-90 opacity-60"
-                    : "scale-75 opacity-20"
-                }
-              `}
-              style={{ width: isActive ? "320px" : "260px" }}
-              onClick={() => setCurrentCityIndex(index)}
-            >
-              <div className="relative">
-                <img
-                  src={location.image}
-                  alt={location.city}
-                  className="w-full h-60 object-cover transition-transform duration-500 hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/10 to-transparent"></div>
+                return (
+                  <div
+                    key={index}
+                    onClick={() => setCurrentCityIndex(index)}
+                    className={`
+                      cursor-pointer transition-all duration-500
+                      rounded-2xl overflow-hidden bg-card shadow-sm border border-border/40
+                      ${isActive ? "scale-100 opacity-100" : "scale-90 opacity-50 hidden sm:block"}
+                    `}
+                    style={{ width: "280px" }}
+                  >
+                    <div className="relative">
+                      <img
+                        src={location.image}
+                        alt={location.city}
+                        className="w-full h-56 object-cover"
+                      />
 
-                {/* City name */}
-                <div className="absolute bottom-4 left-4">
-                  <h3 className="text-white text-2xl font-semibold tracking-tight drop-shadow-md">
-                    {location.city}
-                  </h3>
-                </div>
-              </div>
+                      {/* Overlay */}
+                      <div className="absolute inset-0 bg-black/30" />
+
+                      {/* City Name */}
+                      <div className="absolute bottom-4 left-4">
+                        <h3 className="text-white text-xl font-semibold">
+                          {location.city}
+                        </h3>
+                      </div>
+                    </div>
+                  </div>
+                )
+              })}
             </div>
-          )
-        })}
-      </div>
 
-      {/* Controls */}
-      <button
-        onClick={() => setCurrentCityIndex((prev) => (prev - 1 + cities.length) % cities.length)}
-        className="absolute left-0 top-1/2 -translate-y-1/2 bg-white/70 hover:bg-white rounded-full p-2 shadow-sm"
-      >
-        <ChevronLeft className="w-5 h-5 text-primary" />
-      </button>
+            {/* MOBILE ONLY CONTROLS */}
+            <div className="flex justify-between mt-8 sm:hidden">
+              <button
+                onClick={() =>
+                  setCurrentCityIndex(
+                    (prev) => (prev - 1 + cities.length) % cities.length
+                  )
+                }
+                className="rounded-full border border-border p-3 bg-background shadow-sm"
+              >
+                <ChevronLeft className="w-5 h-5 text-primary" />
+              </button>
 
-      <button
-        onClick={() => setCurrentCityIndex((prev) => (prev + 1) % cities.length)}
-        className="absolute right-0 top-1/2 -translate-y-1/2 bg-white/70 hover:bg-white rounded-full p-2 shadow-sm"
-      >
-        <ChevronRight className="w-5 h-5 text-primary" />
-      </button>
-    </div>
-  </div>
-</section>
+              <button
+                onClick={() =>
+                  setCurrentCityIndex((prev) => (prev + 1) % cities.length)
+                }
+                className="rounded-full border border-border p-3 bg-background shadow-sm"
+              >
+                <ChevronRight className="w-5 h-5 text-primary" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
 
 
 
