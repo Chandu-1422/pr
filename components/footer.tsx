@@ -193,6 +193,7 @@ export function Footer() {
         { href: "/about", label: "About Us" },
         { href: "/services", label: "Our Services" },
         { href: "/blog", label: "Blog & Insights" },
+        { href: "/privacy-policy", label: "Privacy Policy" },
         { href: "/contact", label: "Contact" },
       ].map(({ href, label }) => (
         <Link
@@ -205,6 +206,12 @@ export function Footer() {
       ))}
     </div>
 
+    
+  </div>
+
+  {/* Col 3: Newsletter (2 cols wide) */}
+  <div className="lg:col-span-2 space-y-6">
+
     <div className="pt-4">
       <h4 className="font-semibold text-white mb-3">Services</h4>
       <div className="space-y-2">
@@ -215,45 +222,7 @@ export function Footer() {
         ))}
       </div>
     </div>
-  </div>
-
-  {/* Col 3: Newsletter (2 cols wide) */}
-  <div className="lg:col-span-2 space-y-6">
-    <h3 className="font-semibold text-lg text-white">Stay Connected</h3>
-    <p className="text-white/80 text-sm leading-relaxed">
-      Get exclusive updates, workspace tips, and member-only offers delivered to your inbox.
-    </p>
-
-    <form onSubmit={handleSubscribe} className="space-y-4">
-      <div className="relative">
-        <Input
-          type="email"
-          placeholder="Enter your email"
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-          className="bg-white/10 border-white/30 text-white placeholder:text-white/60 focus:border-secondary focus:ring-2 focus:ring-secondary/20"
-          required
-        />
-      </div>
-      <Button
-        type="submit"
-        className="w-full bg-gradient-to-r from-secondary to-secondary/90 text-secondary-foreground hover:from-secondary/90 hover:to-secondary font-semibold hover-lift shadow-lg"
-        disabled={isSubscribed}
-      >
-        {isSubscribed ? (
-          <>
-            <span className="mr-2">✓</span>
-            Subscribed!
-          </>
-        ) : (
-          <>
-            <Mail className="w-4 h-4 mr-2" />
-            Subscribe Now
-          </>
-        )}
-      </Button>
-    </form>
-
+    
     <div className="pt-4">
       <h4 className="font-semibold text-white mb-3">Prime Locations</h4>
       <div className="space-y-2">
@@ -287,12 +256,22 @@ export function Footer() {
 
 
         <div className="border-t border-white/20 pt-8">
-        <div className="flex justify-center">
-          <p className="text-white/60 text-sm">
-            © 2023 Ally Spaces. All rights reserved.
-          </p>
-        </div>
-      </div>
+  <div className="flex flex-col sm:flex-row items-center justify-center gap-4 text-center">
+    <p className="text-white/60 text-sm">
+      © 2026 Ally Spaces. All rights reserved.
+    </p>
+
+    <span className="hidden sm:block text-white/40">|</span>
+
+    <Link
+      href="/privacy-policy"
+      className="text-white/70 text-sm hover:text-secondary transition-colors underline-offset-4 hover:underline"
+    >
+      Privacy Policy
+    </Link>
+  </div>
+</div>
+
       </div>
     </footer>
   )
