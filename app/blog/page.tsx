@@ -362,65 +362,6 @@ export default function BlogPage() {
         </div>
       </section>
 
-      {/* Newsletter CTA */}
-      <section className="py-20 relative overflow-hidden flex items-center justify-center">
-        {/* Background Video */}
-        <video
-          className="absolute inset-0 w-full h-full object-cover opacity-70 blur-[2px]"
-          autoPlay
-          loop
-          muted
-          playsInline
-        >
-          <source src="/grady.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-
-        {/* Gradient Overlay for Contrast */}
-        <div
-          className="absolute inset-0"
-          style={{
-            background:
-              "linear-gradient(135deg, rgba(10, 35, 66, 0.9) 0%, rgba(26, 54, 93, 0.85) 25%, rgba(45, 74, 107, 0.8) 50%, rgba(10, 35, 66, 0.9) 100%)",
-          }}
-        ></div>
-
-        {/* Floating Gradient Circles */}
-        <div className="absolute inset-0 opacity-20">
-          <div className="absolute top-10 right-10 w-64 h-64 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-full blur-3xl animate-float"></div>
-          <div
-            className="absolute bottom-10 left-10 w-80 h-80 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full blur-3xl animate-float-reverse"
-            style={{ animationDelay: "2s" }}
-          ></div>
-        </div>
-
-        {/* Content */}
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-          <div className="max-w-3xl mx-auto space-y-8 fade-in-up">
-            <h2 className="text-4xl md:text-5xl font-bold text-white text-balance">
-              Stay Updated with <span className="text-secondary">Latest Insights</span>
-            </h2>
-            <p className="text-xl text-white/90 leading-relaxed text-pretty">
-              Subscribe to our newsletter and never miss the latest trends, tips, and insights from the world of co-working.
-            </p>
-
-            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center max-w-md mx-auto">
-            <input
-              type="email"
-              placeholder="Enter your email"
-              className="flex-1 px-4 py-3 rounded-lg bg-white/10 border border-white/30 text-white placeholder:text-white/70 focus:ring-2 focus:ring-secondary focus:border-transparent backdrop-blur-md transition-all duration-300"
-            />
-            <Button
-              size="lg"
-              className="bg-secondary text-secondary-foreground hover:bg-secondary/90 font-semibold px-8 py-3 rounded-lg hover-lift"
-            >
-            Subscribe
-            </Button>
-            </div>
-          </div>
-        </div>
-      </section>
-
 
       <Footer />
     </div>
