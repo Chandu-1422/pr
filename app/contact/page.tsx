@@ -49,46 +49,43 @@ export default function ContactPage() {
   }
 
   const handleSubmit = async (e: React.FormEvent) => {
-  e.preventDefault()
-  setIsSubmitting(true)
-  setSubmitStatus("idle")
+  e.preventDefault();
+  setIsSubmitting(true);
 
   try {
-    const formBody = new URLSearchParams({
-      name: formData.name,
-      email: formData.email,
-      phone: formData.phone,
-      subject: formData.subject,
-      message: formData.message,
-    })
+
+    const formDataToSend = new FormData();
+    formDataToSend.append("name", formData.name);
+    formDataToSend.append("email", formData.email);
+    formDataToSend.append("phone", formData.phone);
+    formDataToSend.append("subject", formData.subject);
+    formDataToSend.append("message", formData.message);
 
     await fetch(
-      "https://script.google.com/macros/s/AKfycbxkG8tMJ6SfnseXbSQ3Dhb6F6xwUEYvPEEKE0UPFK_Y2xbB74ZAT3PFGypz-gHncnio_Q/exec",
+      "https://script.google.com/macros/s/AKfycbwl7nH5qsaFwLTjXmhIyLRDUVh6ENraVIvkdeTX4DP8LYVZ9gNqYjfMjgv-XiBXGfQ0WQ/exec",
       {
         method: "POST",
-        headers: {
-          "Content-Type": "application/x-www-form-urlencoded",
-        },
-        body: formBody.toString(),
+        body: formDataToSend,
       }
-    )
+    );
 
-    setSubmitStatus("success")
+    setSubmitStatus("success");
+
     setFormData({
       name: "",
       email: "",
       phone: "",
       subject: "",
       message: "",
-    })
+    });
 
   } catch (error) {
-    console.error(error)
-    setSubmitStatus("error")
-  } finally {
-    setIsSubmitting(false)
+    console.error(error);
+    setSubmitStatus("error");
   }
-}
+
+  setIsSubmitting(false);
+};
   const faqData = [
     {
       question: "Can I book meeting rooms and event spaces?",
