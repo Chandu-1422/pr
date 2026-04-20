@@ -19,12 +19,19 @@ export default function NCRSpacesPage() {
     { name: "Cowrks", location: "Gurgaon", no_of_branches: "4", image: "/ncr/cowrks.png" },
     { name: "AltF Coworking", location: "Saket", no_of_branches: "3", image: "/ncr/altf.png" },
     { name: "BHIVE", location: "Noida", no_of_branches: "4", image: "/ncr/bhive.png" },
-    { name: "Ofis Square", location: "Netaji Subhash Place", no_of_branches: "2", image: "/ncr/ofissquare.png" },
+    { name: "Ofis Square", location: "Netaji Subhash Place", no_of_branches: "2", image: "/ncr/ofis.png" },
     { name: "DevX", location: "Gurgaon", no_of_branches: "3", image: "/ncr/devx.png" },
     { name: "Hub and Oak", location: "Udyog Vihar", no_of_branches: "2", image: "/ncr/hubandoak.png" },
-    { name: "The Office Pass", location: "South Delhi", no_of_branches: "2", image: "/ncr/officepass.png" },
-    { name: "Work Studio", location: "Noida", no_of_branches: "2", image: "/ncr/workstudio.png" },
+    { name: "The Office Pass", location: "South Delhi", no_of_branches: "2", image: "/ncr/theofficepass.png" },
+    { name: "Nukleus", location: "Noida", no_of_branches: "6", image: "/ncr/nukleus.png" },
     { name: "Spacetime", location: "Gurgaon", no_of_branches: "1", image: "/ncr/spacetime.png" },
+    { name: "Regus", location: "Connaught Place", no_of_branches: "15", image: "/ncr/regus.png" },
+    { name: "Vatika Business Centre", location: "Gurgaon", no_of_branches: "7", image: "/ncr/vatika.png" },
+    { name: "Spring House", location: "Okhla", no_of_branches: "4", image: "/ncr/springhouse.png" },
+    { name: "CoWrks Aerocity", location: "Aerocity", no_of_branches: "3", image: "/ncr/cowrks-aerocity.png" },
+    { name: "Collab Cowork", location: "Noida", no_of_branches: "2", image: "/ncr/collab.png" },
+    { name: "Fume Co", location: "Gurgaon", no_of_branches: "2", image: "/ncr/fumeco.png" }
+
   ];
 
   return (
