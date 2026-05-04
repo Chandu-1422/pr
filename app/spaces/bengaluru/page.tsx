@@ -95,17 +95,11 @@ export default function BangaloreSpacesPage() {
 
                 {/* 🔥 CONNECT NOW → OPEN POPUP FORM */}
                 <Button
-  onClick={() =>
-    openModal({
-      city: "Bangalore",
-      space: space.name,
-    })
-  }
-  className="mt-4 w-full py-5 text-base font-semibold rounded-xl bg-primary hover:bg-yellow-400 hover:text-black transition-all duration-300"
->
-  Connect Now
-</Button>
-
+                  onClick={openModal}
+                  className="mt-4 w-full py-5 text-base font-semibold rounded-xl bg-primary hover:bg-yellow-400 hover:text-black transition-all duration-300"
+                >
+                  Connect Now
+                </Button>
               </div>
             </div>
           ))}
